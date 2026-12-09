@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-09T17:14:02.547367+00:00",
+  "status": "CANDIDATE_AUDIT_CAPTURED_NOT_GLOBAL_SECURITY_ACCEPTANCE",
+  "command": [
+    "/opt/homebrew/bin/npm",
+    "audit",
+    "--json",
+    "--package-lock-only",
+    "--ignore-scripts",
+    "--fund=false",
+    "--progress=false",
+    "--cache",
+    "/Users/m1/builds/otz-full-recovery-05536079/dependency-audit-react01/cache"
+  ],
+  "actual_exit": 1,
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 4,
+      "moderate": 37,
+      "high": 25,
+      "critical": 25,
+      "total": 91
+    },
+    "dependencies": {
+      "prod": 1153,
+      "dev": 555,
+      "optional": 30,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 1736
+    }
+  },
+  "sanitize_html_finding": null,
+  "findings_in_sanitizer_subtree": [],
+  "source_and_private_inputs_unchanged": true,
+  "no_installs_or_fixes": true,
+  "audit_sha256": "ed728e88d3f8b81f20c9476ff70a383a9d544051c8813244a78797a4e1ac9d0c",
+  "baseline_audit_sha256": "3cbba72d1b08828bcd32e9f3bf6012f6872034ff6cdc7f18a390a121624f5faa",
+  "input_sha256": {
+    "package.json": "adabe8727edc526898f9912df8d55113f8a492edf79700af1763343d5f353970",
+    "package-lock.json": "c9b941a7586191bc25a172b8033816928a3d010cec7e94ec3c0613e938b76cc4"
+  }
+}

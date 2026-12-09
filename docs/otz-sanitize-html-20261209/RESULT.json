@@ -1,0 +1,82 @@
+{
+  "status": "SCOPED_SANITIZER_REMEDIATION_QUALIFIED_NATIVE_INTEGRATION_OPEN",
+  "source": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+  "base": "cb649ccd31a1a61a1ee30cb82dafaad3e42aa96f",
+  "original_repository": "davidpovarsky/Sefaria-Mobile",
+  "branch": "otz/sanitize-html-05536079",
+  "product_changes": [
+    "package.json: sanitize-html exact2.18.2",
+    "package-lock.json: npm-generated16-row required dependency closure"
+  ],
+  "all_other_lock_entries_equal": true,
+  "react_rn_expo_pins_unchanged": true,
+  "original_source_sefaria_js_sha256": "893e9449c48b9ae56a4a186710dcc2de5e1b65b047e8a2ca098355e190df36e9",
+  "original_metro_config_sha256": "68d0ef751be6b7ee4915d0b223b0ebbcd34e86a59b3d8b7b55f91593d07c044d",
+  "original_babel_config_sha256": "3682b1d9a974354f278bf413649d1e4124c4851208f404b4a84b7fc3582f4bfa",
+  "package_sha256": "adabe8727edc526898f9912df8d55113f8a492edf79700af1763343d5f353970",
+  "lock_sha256": "c9b941a7586191bc25a172b8033816928a3d010cec7e94ec3c0613e938b76cc4",
+  "benign_test_fixture_sha256": "58e44af0e925af85a094c68aeffe70a322faf59fb8ff93623e354291430802bd",
+  "metro_fixture_driver_sha256": "8b4e0fc462b02a46970b3745ced76f6122b86ce4e1c985f4f9a748ef7fdc4c9e",
+  "whole_original_method_sha256": "ae662e4232b95963ee20ff09ff6a8bcd3bf2c4968d2d4764281d27140588151e",
+  "benign_runs": [
+    {
+      "variant": "baseline",
+      "passed": 36,
+      "failed": 0,
+      "result_sha256": "4dd8debc1a2b19c583fa75f2a0fce73b64f7d9a48567c1f4da049377b1da7c68"
+    },
+    {
+      "variant": "candidate",
+      "passed": 36,
+      "failed": 0,
+      "result_sha256": "a05ead034729855702389c86a95027266c167974a115320f21472a66caf249b7"
+    }
+  ],
+  "metro_hermes_result_sha256": "7ec62d13d2a6cc37f4101f1e73597426637114694da549c3b0371c6693208317",
+  "metro_modules": 106,
+  "old_donor_sanitizer_absent": true,
+  "all_actual_physical_source_map_contents_equal": true,
+  "hermes_binary_sha256": "692d632cd4093b5225ed9194de0c223a9129b1f852515a0d86907e834c57950e",
+  "hermes_bytecode": {
+    "bytes": 484883,
+    "sha256": "0ccbfd4cb409c720c574f6d41e4e5ab8aa34e0ba5c2abee6632508d36dd2d9a0"
+  },
+  "hermes_warnings": "Two undeclared-global compiler warnings (Buffer and Promise) retained; compiler exit0. No Hermes runtime/device/full-app claim.",
+  "audit_sha256": "ed728e88d3f8b81f20c9476ff70a383a9d544051c8813244a78797a4e1ac9d0c",
+  "sanitize_html_audit_finding": null,
+  "overall_audit_exit": 1,
+  "overall_audit_counts": {
+    "info": 0,
+    "low": 4,
+    "moderate": 37,
+    "high": 25,
+    "critical": 25,
+    "total": 91
+  },
+  "global_security_acceptance": false,
+  "upstream_primary_sources": [
+    {
+      "url": "https://www.npmjs.com/package/sanitize-html",
+      "observed_version": "2.18.2"
+    },
+    {
+      "url": "https://github.com/apostrophecms/apostrophe/blob/main/packages/sanitize-html/CHANGELOG.md",
+      "version_date": "2026-11-11",
+      "node_minimum": "22.12.0"
+    },
+    {
+      "url": "https://registry.npmjs.org/sanitize-html/2.18.2",
+      "integrity": "sha512-LTQVNHBeKB5qIae9x2J2Fw68ORnES++8vzYaG7DFT8P4GVCJFeHffHnRUzf5Mrxfx+4GweIvMRqkBPHHodaVNg=="
+    }
+  ],
+  "no_exploit_or_vulnerability_reproduction": true,
+  "raw": {
+    "members": 2268,
+    "archive_bytes": 5370689,
+    "archive_sha256": "a0843e01d825ab920cf3553c5b02ad16b1181b3a299f544c5a265ffb342a3235",
+    "all_members_readback_verified": true,
+    "scope": "Owned evidence, exact integrity-locked leaf node_modules including licenses, all36 benign baseline/candidate outcomes, actual106-module JS/map/HBC artifacts and failed fixture setup attempts. Regenerable private caches excluded."
+  },
+  "first_maktabah_source_unchanged": "5cf3521ad13dfd80679193f0d0174aa783a06dc2",
+  "integration_next": "Independent peer, exact original gitlink/pin provenance update, original source/owner gates and composed native acceptance. No automatic audit-fix or blanket peer/runtime upgrade."
+}

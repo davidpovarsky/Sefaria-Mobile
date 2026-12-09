@@ -1,0 +1,637 @@
+[
+  {
+    "path": "__prelude__",
+    "virtual": true,
+    "content_sha256": "c118cbe823031197e989134a0354275067d0f5c0157dde853f46dac3b132adc9"
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/metro-runtime/src/polyfills/require.js",
+    "bytes": 22323,
+    "sha256": "5a5073fd9638ea138fe477c9b187fe3de1274d363fe3009102b72f6cab002354",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@react-native/js-polyfills/console.js",
+    "bytes": 19889,
+    "sha256": "772bc8bd7568cda8765244ecc2b895acf691e1f69ddd0bb1c88e94167413b7d6",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@react-native/js-polyfills/error-guard.js",
+    "bytes": 4195,
+    "sha256": "00fbe5213cdec2aac894cc090dd20c5057a0fba4bd035a27c86c0ccf727b9d05",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/metro-component02/benign-entry.js",
+    "bytes": 7367,
+    "sha256": "7b4728e16322c4dcb23768a635af094060a78a0329931b8d9d7a179f8109510b",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/slicedToArray.js",
+    "bytes": 509,
+    "sha256": "948fc984a2129185ac7978f47964850e48fb6d5be5d1de598ea2c58f73aa1a56",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/arrayWithHoles.js",
+    "bytes": 177,
+    "sha256": "7c0b4ff1b7dda597d4332a3bc04f5110b8fcd2c5461ebb9251884323feafbea2",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/iterableToArrayLimit.js",
+    "bytes": 790,
+    "sha256": "e356723691878b73bbbb52c6c8c6025262832710741f446736341b46c52bcdca",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/unsupportedIterableToArray.js",
+    "bytes": 573,
+    "sha256": "316c7b1404093c97f80c55b0a658cd20a519f73d0e5db71b8bdec80406154fba",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/arrayLikeToArray.js",
+    "bytes": 268,
+    "sha256": "66115a7e135e20013756c8d42417a75ee0c9661e28225799afca147b5cd2b2c2",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/nonIterableRest.js",
+    "bytes": 308,
+    "sha256": "0017ec49ad3a5a7b4628c9f86314e38f1c0ddcfc7b937c6fc91f6a75c12ed8ec",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/index.js",
+    "bytes": 50846,
+    "sha256": "c5a1cc3e359ce6575bd112ebca4f7c981345e4290f1611d48931c65dc6cdfbde",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/htmlparser2/dist/index.js",
+    "bytes": 1923,
+    "sha256": "a87b86d915effe39edf97a54eed19b2d7d86b9d48fca2fd2d345e18307661429",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/htmlparser2/dist/Parser.js",
+    "bytes": 21036,
+    "sha256": "b7bfa388ba057b2c41c899fb6375144b3ef86ce0967c047d7fe6bd37c1c4a45b",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/classCallCheck.js",
+    "bytes": 229,
+    "sha256": "eabde6853895dfeabcf074d5b7e15dd6e98db5c4630aa613f28f275e14f82696",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/createClass.js",
+    "bytes": 583,
+    "sha256": "7f4adab899691023e9258fbce06396f664d7e01d502f6f8dba6c5162c0f40cb6",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/toPropertyKey.js",
+    "bytes": 317,
+    "sha256": "b0df5d1d686cb6c7d689f73be9c38390bbd0c7e3365ad7965860eb0dcd19fa51",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/typeof.js",
+    "bytes": 534,
+    "sha256": "22f7e2a720b249f266973253a1176b87add1f40b12512d5c9e886339a94c030a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/toPrimitive.js",
+    "bytes": 494,
+    "sha256": "c51748689c9e49b332db038a809cc8adafe5049b9ee47d317cee8b9b692b4e80",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/htmlparser2/dist/Tokenizer.js",
+    "bytes": 40603,
+    "sha256": "a72bbfa5eafa92fdbfb5c3d7e73f7e327ea5a05843f0b2e2821504d433821749",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/decode.js",
+    "bytes": 49384,
+    "sha256": "6ce0048039ae0f9dab6e21dd1309661bcfe7e3beabfab1f15cdd61adb91e20b7",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/decode-codepoint.js",
+    "bytes": 2413,
+    "sha256": "dddf76e72987697316e647f046b2755dafe16308fe83159969b3155e0ebf3beb",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/generated/decode-data-html.js",
+    "bytes": 18811,
+    "sha256": "1ff1226550125bb8976dd032b2dcfc37ba311863dbf9ae69b4b16922f5a38ead",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/internal/decode-shared.js",
+    "bytes": 8252,
+    "sha256": "cd26388e8ec3fdc2c4b212883e9ae460a4fe6dd37d80d0dacffd6b0087171b6b",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/generated/decode-data-xml.js",
+    "bytes": 330,
+    "sha256": "e549a5fd573d540a4652c81fab6655f3418c34c1613a30ed245ca017d9a5b730",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/entities/dist/internal/bin-trie-flags.js",
+    "bytes": 2847,
+    "sha256": "8bb285f9ab41b9fd2525c83902c99b36e7c36da7cb7fa3be574d68f328183de5",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domhandler/dist/index.js",
+    "bytes": 4800,
+    "sha256": "b0673f30b5e9b947a3d87137f65e4b0f07a1ee1585551f35983863bb36c3c057",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domelementtype/dist/index.js",
+    "bytes": 2222,
+    "sha256": "db54e30134f36dfd2841da8f7cd57cac532139434a729c05f95834e4226e9802",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domhandler/dist/node.js",
+    "bytes": 9626,
+    "sha256": "f76455c2b1263761d98766c84ffdba453bdd9971488dc18be9cb0a029fa5d911",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/callSuper.js",
+    "bytes": 509,
+    "sha256": "08b9e8329c408e5f63723e3651b90708d43f36340ae225253b23d3e04d0abc67",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/getPrototypeOf.js",
+    "bytes": 412,
+    "sha256": "162f06ebc9d62ec8762586cf7848ac5196e54a4d590db81661c5b2ca4706020f",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/isNativeReflectConstruct.js",
+    "bytes": 476,
+    "sha256": "7c2b9984eb9e82d0600988a4fd2d91cb22f08f0a3a17783c89e963193ef4a17b",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/possibleConstructorReturn.js",
+    "bytes": 493,
+    "sha256": "f79b305b2747f38f99da9da786a0514cf925fc2b44e4f512d6a1cb6e3ec0e051",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/assertThisInitialized.js",
+    "bytes": 276,
+    "sha256": "ddf6869fae6b77624b830ea0c845270ec29a30f7101ef7e8c55cbf159b02cbda",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/inherits.js",
+    "bytes": 536,
+    "sha256": "57d25ae18e57fe8c232ff564feaedf3d7018f375c45ec4e497d3f883ab51d3be",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/setPrototypeOf.js",
+    "bytes": 400,
+    "sha256": "ffbe48bf7c81f4b37de5e3586f33bf378337cc48de13c41e419d434fa9d708d7",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/index.js",
+    "bytes": 250,
+    "sha256": "8833c2c735d646f1e60989bad8a9fb7fcfc482bafd0333a44b19763b112bc8fa",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/feeds.js",
+    "bytes": 11080,
+    "sha256": "8c89586f94e9db5c99a7f002d13c66c893e7ea1428d012d0c02dd101620ff019",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/legacy.js",
+    "bytes": 5881,
+    "sha256": "00f0a5547ee3a2aabafb37fc3c7942d0fbad1ae8e9ab53ea27375fe1a8f29eef",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/querying.js",
+    "bytes": 6436,
+    "sha256": "13ab4ef8eb824a9aad2857eaa22cf4e891cdd373b009e426faaa711419a35f12",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/traversal.js",
+    "bytes": 3095,
+    "sha256": "c70ce98b89821ec5da98685aa82ee5a71db177488e396726cec15a23c59eb1c4",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/stringify.js",
+    "bytes": 4541,
+    "sha256": "e2dbfb425005a81985ba3bfeb28533adde1ca32c2896f52f40c7fb76d7eb90f2",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/dist/index.js",
+    "bytes": 13849,
+    "sha256": "6b4b8cd148e32e48dd22c595e958acac1f3550c577d7a23bd1c69c16d5c8e67c",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/index.js",
+    "bytes": 3552,
+    "sha256": "efacf1df956b3d7156a17653cd241f3328f9a6fe1a4b61f098efc1bed2fa9a0e",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/decode.js",
+    "bytes": 44274,
+    "sha256": "84447c68870d330d2d9f72fc6dd34fceeba9e2061339da0c24f5a645edf4ca88",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/superPropGet.js",
+    "bytes": 387,
+    "sha256": "0226a3156e0131bc21fc220b2707ae407fe6e99fe00817dbfa2c237e79701278",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/get.js",
+    "bytes": 583,
+    "sha256": "99bc358bbb59607de0a9abb59c1ee5cc082542969e2ab0e1c3b1d23d0f72353a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/superPropBase.js",
+    "bytes": 287,
+    "sha256": "13bc90037c4c70f756bdc2f910ba4390c1c583171bdf990ad970cc5460fa8682",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/decode-codepoint.js",
+    "bytes": 2409,
+    "sha256": "c5c52b66256cc5a84b84a516ed78cc76256ec99c47344041f11d3e67010c4a64",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/generated/decode-data-html.js",
+    "bytes": 26305,
+    "sha256": "f26a918fce4ad7e365d8715559291e40dd16be38f50bc6b71b0a64eed2ff32b2",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/internal/decode-data-format.js",
+    "bytes": 6523,
+    "sha256": "e2c3e8fb026292e55b124165680665593000c077af4c1c80f39a4b7451f8f2a8",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/encode.js",
+    "bytes": 12340,
+    "sha256": "3e4fada680dd848e235df9835c766845172e8731b02cfbfea396448ec4f306a4",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/escape.js",
+    "bytes": 5670,
+    "sha256": "c9321bcfd5431fe2f81038614d1d84636328456e38be1df57e6bf3e2e24edac5",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities/dist/generated/encode-html.js",
+    "bytes": 10042,
+    "sha256": "8b76a4028ff2a691a67c02405af473be5028db93da2cb94a9343039d69609d30",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/dom-serializer/dist/foreign-names.js",
+    "bytes": 1792,
+    "sha256": "0dd864533becc828ad35ff1dff5d29aae3420e51c916ad013796932b843393a0",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/helpers.js",
+    "bytes": 10697,
+    "sha256": "1f96b9deb4135d1347d810b9754c5ad661f803bbe041a89f3fd689e9f2d1c7f0",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/domutils/dist/manipulation.js",
+    "bytes": 5836,
+    "sha256": "aa37df5193ee469a04618b2540bd4c242f884d2ef60efdc8d8277c98f8e2218a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/escape-string-regexp/index.js",
+    "bytes": 461,
+    "sha256": "d7170b45e3faf26da2fcb2b4a2fac19af142b44d2ec5ae7760700896749a5886",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/node_modules/is-plain-object/dist/is-plain-object.js",
+    "bytes": 786,
+    "sha256": "082f1a1eee67eba44f6413fccdb61c226a35ca32c4e75bb0a5d41ee1dea57b5f",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/parse-srcset/src/parse-srcset.js",
+    "bytes": 10540,
+    "sha256": "de420def62ee4e96192248638bfdc62184587d8956fbbbdc7207a89071293f3e",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/postcss.js",
+    "bytes": 2898,
+    "sha256": "80304467231d94293a4c1ca5549d6d5a6fe9985171f3e64b98c3c1c22d08a4f9",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/at-rule.js",
+    "bytes": 471,
+    "sha256": "33b932bda8f304e9838a70232673326b6c0fd5fa030df35071bf36c127042a0b",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/container.js",
+    "bytes": 12350,
+    "sha256": "e2fc6a559238ac8186ef56d13d340b7c62c04ba9551e2edc027e761eb393ddd0",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/comment.js",
+    "bytes": 203,
+    "sha256": "674385438f42526f2c05c19dfb66fcc521f5cf180ccc85b3215ad5c07ac21a40",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/node.js",
+    "bytes": 12594,
+    "sha256": "6ba324e0e783fc9bc79742a6afa5a21da70bff04ede737ea3dce8c1989e6a895",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/css-syntax-error.js",
+    "bytes": 3606,
+    "sha256": "521e88cc3baee10935a09d6d2d84cfebd987bc1697b28cc2412e62b2157d8b1d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/wrapNativeSuper.js",
+    "bytes": 1164,
+    "sha256": "eef664bdf3309b063abbcb7f90631f416c46a0cabd2b1a409966336741b3c41d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/isNativeFunction.js",
+    "bytes": 280,
+    "sha256": "ab86249eac543d544e397a6fd321d2032f09828770d711a55b1f48b5365bfa1d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/construct.js",
+    "bytes": 475,
+    "sha256": "3de8bdf232ce0f399e96e3b9eb92773a7cba2e1066d79c115cc2824a28a820ff",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/picocolors/picocolors.browser.js",
+    "bytes": 598,
+    "sha256": "a2e045ba16013e35c7045797ae940e3ea1c0e0ada13467bc73f7538690ea091a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/metro-runtime/src/modules/empty-module.js",
+    "bytes": 14,
+    "sha256": "77f5eec38c5ef075e11892244ccf9e249d82937e07401398df98319568775a17",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/stringifier.js",
+    "bytes": 11527,
+    "sha256": "9652479c2f660511db3e6229097a261b5d9cd150328462c6d5c6dd06dd2d0a96",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/stringify.js",
+    "bytes": 2540,
+    "sha256": "520baa093e7a66bf127ad9237f812eeb309090eb402cb1a664f304919a1fcff5",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/symbols.js",
+    "bytes": 91,
+    "sha256": "eb8ab8b9648d400ec3e8e37e75dc159734b97ba21137f12da11b4afc2547a1b4",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/declaration.js",
+    "bytes": 495,
+    "sha256": "2ccb78406c7a45aab26fc463a0fe5e3e855caf3ab1ba283616ae867046aa3b54",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/document.js",
+    "bytes": 654,
+    "sha256": "f66f02fde48389fe1a361a8f71da7ee0236a49c94cf22378e70ba6a2e9f4fab1",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/fromJSON.js",
+    "bytes": 2810,
+    "sha256": "2d9efb16f305c45f05d30e6727ad3d475c89e08ef893d913c3839f5ce899db17",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/objectWithoutProperties.js",
+    "bytes": 553,
+    "sha256": "6695bc6d45fc714953589b86e47fff111d5b9e134cc4f829b380f8196641f96d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/objectWithoutPropertiesLoose.js",
+    "bytes": 343,
+    "sha256": "09a4f2cb43c4bc24c362d724a4e059ed04e521b586150017a88e8e1266dd660d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/input.js",
+    "bytes": 7262,
+    "sha256": "7301c58cb7b7e6cf416dc3658a6bfc23852f8cead7cd5518f8d3db29b787752a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/nanoid/non-secure/index.js",
+    "bytes": 508,
+    "sha256": "c899e2811f0c0b89624f11370da64d381ef3f96be2937c1414130895f5622325",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/previous-map.js",
+    "bytes": 5130,
+    "sha256": "87e1c0148d0be6cfdb835c531347c43b52bd64f193275f167093dae75adc1394",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/root.js",
+    "bytes": 1606,
+    "sha256": "872a512fa232b23f5231070bd981d3eb390316d8776ba5ccb64f723e4b7088bb",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/rule.js",
+    "bytes": 569,
+    "sha256": "216ca23a33b1a0145c7925daa442a34e33a9ea41c6f3bb58fca7c4fb355e0166",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/list.js",
+    "bytes": 1745,
+    "sha256": "212ed2b68528dcfeb697ef6e762df2fe37cda84fa1330eb49ff471192e91864d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/lazy-result.js",
+    "bytes": 16265,
+    "sha256": "08a8fb939aa155e6b1a7296659a92091ee336f8fadcdf0100fa53d8555c5a542",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-host-current-492f9042/source/Vendor/SefariaMobile/Upstream/node_modules/@babel/runtime/helpers/asyncToGenerator.js",
+    "bytes": 701,
+    "sha256": "23bf630572b377b79e5967342fc78fc5da98a071664834a133776105acbf9628",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/map-generator.js",
+    "bytes": 10651,
+    "sha256": "ff28666bbd0f23d1c5e5fbf96eb74c0c3857ae9bcbae711fb78eae8ce8ff257d",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/parse.js",
+    "bytes": 1147,
+    "sha256": "7662c5ad1fd5f97a7c1615f0e5e7bc268e762916bcf6fb7bf9dda45537493764",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/parser.js",
+    "bytes": 15641,
+    "sha256": "dd35657d0169b3cc030fc600d5e8cd02b42b5d8ecfd2d965bd17bb09ec6206d2",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/tokenize.js",
+    "bytes": 6561,
+    "sha256": "03cfea52399db617feb39a7e26da5ae6becec22aa086e0548187f18fe8087fae",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/result.js",
+    "bytes": 738,
+    "sha256": "b4239438538d41187fc9a572c83bb89b09524301764ebd4f46c71fe31edd04dd",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/warning.js",
+    "bytes": 1178,
+    "sha256": "29434aead7d4d7cfe0330dc28a91760844048190a02fd044b1662f5896efd5c1",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/warn-once.js",
+    "bytes": 256,
+    "sha256": "5683ff69eeb8e77373a4bd0e0b9da611c7575ee434ba3c458c0552ab4806464a",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/processor.js",
+    "bytes": 1739,
+    "sha256": "39d9ecbcec8d9bf8c7e97e04700f4684263963c1b36127ace64f53ca70daea47",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/no-work-result.js",
+    "bytes": 2611,
+    "sha256": "411685ae0adc636695c32b4c56d8c3f8f7735459111390c8df8f54f412d64ded",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/launder/index.js",
+    "bytes": 16649,
+    "sha256": "5b3ad195a35e9c7005642073ac7bc7a36e5d140847a62f57865f7e2d3523169f",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/dayjs/dayjs.min.js",
+    "bytes": 7161,
+    "sha256": "0198dd0b1f760cded169c7e7ff7eaf56bc36c4c22c7c9b7c683e59437ed8700e",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/index.js",
+    "bytes": 7144,
+    "sha256": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/decode.js",
+    "bytes": 22611,
+    "sha256": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/generated/decode-data-html.js",
+    "bytes": 47822,
+    "sha256": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/generated/decode-data-xml.js",
+    "bytes": 377,
+    "sha256": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/decode_codepoint.js",
+    "bytes": 2312,
+    "sha256": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/encode.js",
+    "bytes": 2967,
+    "sha256": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/generated/encode-html.js",
+    "bytes": 27119,
+    "sha256": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "actual_content_equal": true
+  },
+  {
+    "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/entities/lib/escape.js",
+    "bytes": 4311,
+    "sha256": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "actual_content_equal": true
+  }
+]

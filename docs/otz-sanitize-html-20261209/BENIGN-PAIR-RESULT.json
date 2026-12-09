@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-09T17:09:40.917379+00:00",
+  "source_commit": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+  "product_repo": "davidpovarsky/Sefaria-Mobile",
+  "base": "cb649ccd31a1a61a1ee30cb82dafaad3e42aa96f",
+  "runs": [
+    {
+      "label": "baseline",
+      "install_exit": 0,
+      "test_exit": 0,
+      "source": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "failures": [],
+      "stderr": "",
+      "result_sha256": "4dd8debc1a2b19c583fa75f2a0fce73b64f7d9a48567c1f4da049377b1da7c68",
+      "verbatim_methods_sha256": "ae662e4232b95963ee20ff09ff6a8bcd3bf2c4968d2d4764281d27140588151e",
+      "package_count": 15,
+      "source_lock_entries_exact": true,
+      "install_scripts_skipped": true,
+      "full_application_install_claim": false
+    },
+    {
+      "label": "candidate",
+      "install_exit": 0,
+      "test_exit": 0,
+      "source": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "failures": [],
+      "stderr": "",
+      "result_sha256": "a05ead034729855702389c86a95027266c167974a115320f21472a66caf249b7",
+      "verbatim_methods_sha256": "ae662e4232b95963ee20ff09ff6a8bcd3bf2c4968d2d4764281d27140588151e",
+      "package_count": 18,
+      "source_lock_entries_exact": true,
+      "install_scripts_skipped": true,
+      "full_application_install_claim": false
+    }
+  ],
+  "first_maktabah_source_unchanged": true,
+  "free_after": 32161783808
+}

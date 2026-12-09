@@ -1,0 +1,11 @@
+{
+  "status": "ORIGINAL_SOURCE_PUBLISHED",
+  "at": "2026-12-09T17:20:29.062293+00:00",
+  "source": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+  "branch": "otz/sanitize-html-05536079",
+  "root": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/source",
+  "remote_readback_verified": true,
+  "untracked_owned_verification_driver_only": true,
+  "metro_result_sha256": "7ec62d13d2a6cc37f4101f1e73597426637114694da549c3b0371c6693208317",
+  "original_method_pair_sha256": "002216640b1fe2215aa74820cf864c0bac75ee56bfc3c4add1d6068d8222ce48"
+}

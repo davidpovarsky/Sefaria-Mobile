@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-09T17:07:11.209465+00:00",
+  "status": "ORIGINAL_POLICY_LOCK_VERIFIED",
+  "generator": {
+    "generation_exit": 0,
+    "original_source_policy_matches": "HEAD:Scripts/CI/hq-stage2-focused-apple.py:634:    logged([\"npm\", \"ci\", \"--legacy-peer-deps\"], \"npm-ci.log\", report, cwd=vendor)\n",
+    "actual_successful_build_log_sha256": "4bacf8db391dfb3225306efac717e9f3f6fdd86e1bb9367e39805e770bd566f2",
+    "changed_paths": [
+      "",
+      "node_modules/dayjs",
+      "node_modules/launder",
+      "node_modules/sanitize-html",
+      "node_modules/sanitize-html/node_modules/dom-serializer",
+      "node_modules/sanitize-html/node_modules/dom-serializer/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities",
+      "node_modules/sanitize-html/node_modules/domelementtype",
+      "node_modules/sanitize-html/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/domutils",
+      "node_modules/sanitize-html/node_modules/domutils/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/entities",
+      "node_modules/sanitize-html/node_modules/htmlparser2",
+      "node_modules/sanitize-html/node_modules/is-plain-object",
+      "node_modules/sanitize-html/node_modules/picocolors",
+      "node_modules/sanitize-html/node_modules/postcss"
+    ],
+    "unexpected_unrelated_changes": [],
+    "same_scoped_lock_semantics": true,
+    "generated_package_sha256": "adabe8727edc526898f9912df8d55113f8a492edf79700af1763343d5f353970",
+    "generated_lock_sha256": "c9b941a7586191bc25a172b8033816928a3d010cec7e94ec3c0613e938b76cc4"
+  },
+  "dry_runs": [
+    {
+      "label": "baseline",
+      "returncode": 0,
+      "stdout_tail": "ctions 7.28.5\nadd @babel/helper-globals 7.29.17\nadd @babel/helper-define-polyfill-provider 0.6.5\nadd @babel/helper-create-regexp-features-plugin 7.27.1\nadd @babel/helper-create-class-features-plugin 7.28.6\nadd @babel/helper-compilation-targets 7.27.2\nadd @babel/helper-annotate-as-pure 7.29.17\nadd @babel/generator 7.29.17\nadd @babel/eslint-parser 7.28.0\nadd @babel/core 7.28.0\nadd @babel/compat-data 7.28.0\nadd @babel/code-frame 7.29.17\nadd @ampproject/remapping 2.3.0\n\nadded 1736 packages in 514ms\n",
+      "stderr_tail": "npm warn EBADENGINE Unsupported engine {\nnpm warn EBADENGINE   package: 'link@0.1.5',\nnpm warn EBADENGINE   required: { node: '> 0.4.x < 0.9.0' },\nnpm warn EBADENGINE   current: { node: 'v22.23.5', npm: '10.9.9' }\nnpm warn EBADENGINE }\n",
+      "inputs_unchanged": true,
+      "node_modules_exists": false
+    },
+    {
+      "label": "candidate",
+      "returncode": 0,
+      "stdout_tail": "ctions 7.28.5\nadd @babel/helper-globals 7.29.17\nadd @babel/helper-define-polyfill-provider 0.6.5\nadd @babel/helper-create-regexp-features-plugin 7.27.1\nadd @babel/helper-create-class-features-plugin 7.28.6\nadd @babel/helper-compilation-targets 7.27.2\nadd @babel/helper-annotate-as-pure 7.29.17\nadd @babel/generator 7.29.17\nadd @babel/eslint-parser 7.28.0\nadd @babel/core 7.28.0\nadd @babel/compat-data 7.28.0\nadd @babel/code-frame 7.29.17\nadd @ampproject/remapping 2.3.0\n\nadded 1736 packages in 515ms\n",
+      "stderr_tail": "npm warn EBADENGINE Unsupported engine {\nnpm warn EBADENGINE   package: 'link@0.1.5',\nnpm warn EBADENGINE   required: { node: '> 0.4.x < 0.9.0' },\nnpm warn EBADENGINE   current: { node: 'v22.23.5', npm: '10.9.9' }\nnpm warn EBADENGINE }\n",
+      "inputs_unchanged": true,
+      "node_modules_exists": false
+    }
+  ],
+  "original_failed_dry_run_context": "Original required --legacy-peer-deps omitted; preserved baseline/candidate errors, not a newly demonstrated original-lock defect.",
+  "no_force": true,
+  "no_sdk_react_expo_pin_changes": true,
+  "package_sha256": "adabe8727edc526898f9912df8d55113f8a492edf79700af1763343d5f353970",
+  "lock_sha256": "c9b941a7586191bc25a172b8033816928a3d010cec7e94ec3c0613e938b76cc4"
+}

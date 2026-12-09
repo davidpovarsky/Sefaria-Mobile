@@ -1,0 +1,7 @@
+{
+  "unscoped_generator01": "Normal npm generation without the original legacy-peer policy caused unrelated ws/peer metadata churn; that entire exploratory lock and logs are retained but not selected.",
+  "default_policy_dry_runs": "Both original baseline and scoped candidate rejected the same five peer/ws closure conditions when the new exploratory fixture omitted original --legacy-peer-deps. This was corrected from actual original source driver and successful input11 log, without changing any peer version or weakening original installation.",
+  "metro_component01": "New fixture omitted its private file-map directory, assumed flat maps despite actual indexed sections, and assumed out filename was literal while installed Metro appends .js. The original build returned real JS/map, but aggregate observer failed. Entire failed output/driver are preserved.",
+  "corrected_metro_component02": "Created own cache directory, used supported explicit bundleOut/sourceMapOut API and recursively validated all indexed source contents. Original production source/config/dependency inputs unchanged; actual rerun plus hermesc exits0.",
+  "scope": "No original validation predicate, source engine, production fixture, SDK pin, native platform or permission was changed to admit a failing product."
+}
