@@ -1,0 +1,109 @@
+{
+  "schema": "otzaria.independent-original-sanitizer-review/1",
+  "reviewer": "agent-fee71c65b09a45548183a4f9d1a5d57c",
+  "source": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+  "base": "cb649ccd31a1a61a1ee30cb82dafaad3e42aa96f",
+  "decision": "ACCEPT_SCOPED_SOURCE_COMPONENT_INTAKE_COMPOSED_NATIVE_AND_SECURITY_GATES_OPEN",
+  "scope": "Original Sefaria-Mobile exact sanitize-html 2.18.2 dependency closure; no replacement reader or sanitizer implementation",
+  "independent_bindings": {
+    "status": "MINIMAL_LOCK_ORIGINAL_METHODS_BENIGN_AND_METRO_BINDINGS_VERIFIED",
+    "changed_lock_rows": [
+      "",
+      "node_modules/dayjs",
+      "node_modules/launder",
+      "node_modules/sanitize-html",
+      "node_modules/sanitize-html/node_modules/dom-serializer",
+      "node_modules/sanitize-html/node_modules/dom-serializer/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/dom-serializer/node_modules/entities",
+      "node_modules/sanitize-html/node_modules/domelementtype",
+      "node_modules/sanitize-html/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/domutils",
+      "node_modules/sanitize-html/node_modules/domutils/node_modules/domhandler",
+      "node_modules/sanitize-html/node_modules/entities",
+      "node_modules/sanitize-html/node_modules/htmlparser2",
+      "node_modules/sanitize-html/node_modules/is-plain-object",
+      "node_modules/sanitize-html/node_modules/picocolors",
+      "node_modules/sanitize-html/node_modules/postcss"
+    ],
+    "unchanged_original_production_files": [
+      "sefaria.js",
+      "babel.config.js",
+      "metro.config.js"
+    ],
+    "benign": [
+      {
+        "label": "baseline",
+        "source_dependency_pin": "cb649ccd31a1a61a1ee30cb82dafaad3e42aa96f",
+        "installed_packages": 15,
+        "passed": 36,
+        "result_sha256": "4dd8debc1a2b19c583fa75f2a0fce73b64f7d9a48567c1f4da049377b1da7c68",
+        "leaf_lock_sha256": "53d1b8d664d7563b3b8c07612aed3f4318611228600b6a91a65396c3428d5096"
+      },
+      {
+        "label": "candidate",
+        "source_dependency_pin": "1e7db4c9ce517c89fbae294c4ce299b9822f2bdc",
+        "installed_packages": 18,
+        "passed": 36,
+        "result_sha256": "a05ead034729855702389c86a95027266c167974a115320f21472a66caf249b7",
+        "leaf_lock_sha256": "2d6cf34f6a27978f8a61011e9d9fe852125c55c1910da7801a735394211cb460"
+      }
+    ],
+    "metro_sources": 106,
+    "physical_sources": 105,
+    "virtual_sources": 1,
+    "new_sanitizer_modules": 32,
+    "bundle_sha256": "c9cef72b73b925fa0e3adb0f998a9e7012f1016ad38846c03b0034252a2a1d07",
+    "source_map_sha256": "cd74350568c40f37d428df820a50831cb479a260840446d749e71711b62a31c7",
+    "hbc_sha256": "0ccbfd4cb409c720c574f6d41e4e5ab8aa34e0ba5c2abee6632508d36dd2d9a0",
+    "hermes_warnings_retained": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/metro-component02/benign-ios.jsbundle:13238:9: warning: the variable \"Buffer\" was not declared in function \"fromBase64\"\n    if (Buffer) {\n        ^~~~~~\n/Users/m1/builds/otz-sefaria-sanitize-html-05536079/metro-component02/benign-ios.jsbundle:13760:32: warning: the variable \"Promise\" was not declared in function \"async\"\n        if (this.error) return Promise.reject(this.error);\n                               ^~~~~~~\n",
+    "no_new_tests_or_installs": true
+  },
+  "published_raw_archive": {
+    "archive_binding_status": "PASS",
+    "all2268_sizes_modes_hashes_or_link_targets_verified": true,
+    "archive_sha256": "a0843e01d825ab920cf3553c5b02ad16b1181b3a299f544c5a265ffb342a3235",
+    "manifest_sha256": "324c03751c0515c78bba50cbc1cdb49b1f14179c9b77e6397f619a4ad48a690e",
+    "new_test_runs": 0
+  },
+  "exact_bundle_execution": {
+    "result_sha256": "dd91dc83b630e0274974e36146f137ce662dd9297b8bc088a5dc07a0682dc532",
+    "controller_sha256": "c57612f02d4b975ddddc756880c46e147c21266d33a13a66e336eb80be85670f",
+    "observer_sha256": "afd776d4bce9d8bb5cdb838e4ea7b75de787b75cf1c16d41d65d0705b8cbdd48",
+    "total": 36,
+    "passed": 36,
+    "bundle_sha256": "c9cef72b73b925fa0e3adb0f998a9e7012f1016ad38846c03b0034252a2a1d07",
+    "raw_stdout_equals_result": true,
+    "stderr_empty": true,
+    "controller_exit": 0,
+    "runtime": "Node v22.23.5 vm V8 12.4.254.21-node.57",
+    "injected_values": [
+      "captured console",
+      "global alias to the existing globalThis"
+    ],
+    "no_node_host_capabilities": true,
+    "original_metro_plain_process_env_only": true
+  },
+  "review_findings": [
+    "package.json differs only by exact sanitizer dependency; all16 required npm lock rows and all33 baseline/candidate installed leaf entries independently bound",
+    "Entire original sefaria.js and Metro/Babel configs unchanged; whole two original methods and hardcoded36 benign expected outcomes reviewed",
+    "Actual106-module indexed source map fully bound:105 physical inputs plus original virtual prelude;32 new sanitizer modules and no old donor sanitizer",
+    "Buffer warning comes from unchanged selected postcss PreviousMap helper; original sanitizer index.js calls postcssParse with map:false and original constructor exits before source-map decoding. No general browser/Node API capability added.",
+    "Promise warning comes from original PostCSS async helper; standard Promise exists in isolated execution. Both compiler warnings remain recorded.",
+    "Current original installation --legacy-peer-deps policy was already used by original successful input11; no new peer-policy waiver or full dependency install claimed",
+    "No exploit payload or vulnerability reproduction; benign compatibility only"
+  ],
+  "limitations": {
+    "hermes_runtime_execution": false,
+    "full_app_acceptance": false,
+    "native_ui_acceptance": false,
+    "global_security_acceptance": false,
+    "remaining_audit_affected_package_entries": 91,
+    "new_test_executions_by_reviewer": 0
+  },
+  "required_next": [
+    "Truthful active source/gitlink and lock pin intake; preserve and replay historical native15 evidence instead of rewriting it",
+    "Original exact protected-scope/owner gate; complete current app and original native/SDK/security acceptance",
+    "No full-app, Archive, IPA or TestFlight completion inferred from component evidence"
+  ],
+  "reviewed_at": "2026-12-09T17:39:31.277629+00:00"
+}

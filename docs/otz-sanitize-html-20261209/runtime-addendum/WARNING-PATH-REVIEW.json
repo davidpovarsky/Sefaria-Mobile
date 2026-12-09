@@ -1,0 +1,75 @@
+{
+  "warning_modules": [
+    {
+      "warning_line": 13238,
+      "section_line": 13209,
+      "sources": [
+        "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/previous-map.js"
+      ]
+    },
+    {
+      "warning_line": 13760,
+      "section_line": 13571,
+      "sources": [
+        "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/lazy-result.js"
+      ]
+    }
+  ],
+  "source_context": {
+    "candidate_previous_map": {
+      "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/postcss/lib/previous-map.js",
+      "sha256": "87e1c0148d0be6cfdb835c531347c43b52bd64f193275f167093dae75adc1394",
+      "matches": [
+        {
+          "line": 17,
+          "context": "  }\n}\n\nfunction fromBase64(str) {\n  if (Buffer) {\n    return Buffer.from(str, 'base64').toString()\n  } else {\n    /* c8 ignore next 2 */\n    return window.atob(str)\n  }\n}\n\nclass PreviousMap {\n  constructor(css, opts) {\n    if (opts.map === false) return"
+        },
+        {
+          "line": 62,
+          "context": "\n    let baseUriMatch = text.match(baseCharsetUri) || text.match(baseUri)\n    if (baseUriMatch) {\n      return fromBase64(text.substr(baseUriMatch[0].length))\n    }\n\n    let encoding = text.slice('data:application/json;'.length)\n    encoding = encoding.slice(0, encoding.indexOf(','))\n    throw new Error('Unsupported source map encoding ' + encoding)\n  }\n\n  getAnnotationURL(sourceMapString) {\n    return sourceMapString.replace(/^\\/\\*\\s*# sourceMappingURL=/, '').trim()\n  }\n"
+        }
+      ]
+    },
+    "baseline_previous_map": {
+      "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/baseline/node_modules/sanitize-html/node_modules/postcss/lib/previous-map.js",
+      "sha256": "f69d9601bce6f1759101be5662d8ce699bafee95e2b53daa14778f0be4d433f9",
+      "matches": [
+        {
+          "line": 14,
+          "context": "\nfunction _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }\n\nfunction fromBase64(str) {\n  if (Buffer) {\n    return Buffer.from(str, 'base64').toString();\n  } else {\n    return window.atob(str);\n  }\n}\n/**\n * Source map information from input CSS.\n * For example, source map after Sass compiler.\n *\n * This class will automatically find source map in input CSS or in file system"
+        },
+        {
+          "line": 29,
+          "context": " * near input file (according `from` option).\n *\n * @example\n * const root = postcss.parse(css, { from: 'a.sass.css' })\n * root.input.map //=> PreviousMap\n */\n\n\nvar PreviousMap = /*#__PURE__*/function () {\n  /**\n   * @param {string}         css    Input CSS source.\n   * @param {processOptions} [opts] {@link Processor#process} options.\n   */\n  function PreviousMap(css, opts) {\n    this.loadAnnotation(css);"
+        },
+        {
+          "line": 116,
+          "context": "    }\n\n    if (baseCharsetUri.test(text) || baseUri.test(text)) {\n      return fromBase64(text.substr(RegExp.lastMatch.length));\n    }\n\n    var encoding = text.match(/data:application\\/json;([^,]+),/)[1];\n    throw new Error('Unsupported source map encoding ' + encoding);\n  };\n\n  _proto.loadMap = function loadMap(file, prev) {\n    if (prev === false) return false;\n\n    if (prev) {\n      if (typeof prev === 'string') {"
+        }
+      ]
+    },
+    "candidate_sanitizer": {
+      "path": "/Users/m1/builds/otz-sefaria-sanitize-html-05536079/qualification/candidate/node_modules/sanitize-html/index.js",
+      "sha256": "c5a1cc3e359ce6575bd112ebca4f7c981345e4290f1611d48931c65dc6cdfbde",
+      "matches": [
+        {
+          "line": 5,
+          "context": "const escapeStringRegexp = require('escape-string-regexp');\nconst { isPlainObject } = require('is-plain-object');\nconst parseSrcset = require('parse-srcset');\nconst { parse: postcssParse } = require('postcss');\nconst { naughtyHref: launderNaughtyHref } = require('launder');\n// Tags that can conceivably represent stand-alone media.\nconst mediaTags = [\n  'img', 'audio', 'video', 'picture', 'svg',\n  'object', 'map', 'iframe', 'embed'\n];\n// Tags that are inherently vulnerable to being used in XSS attacks.\nconst vulnerableTags = [ 'script', 'style' ];\n// SVG SMIL animation elements. These do not carry a URL themselves: they\n// retarget an attribute of another element, naming it with `attributeName`\n// and supplying the new value(s) in `values`, `from`, `to` and `by`."
+        },
+        {
+          "line": 607,
+          "context": "            if (a === 'style') {\n              if (options.parseStyleAttributes) {\n                try {\n                  const abstractSyntaxTree = postcssParse(name + ' {' + value + '}', { map: false });\n                  const filteredAST = filterCss(\n                    abstractSyntaxTree,\n                    options.allowedStyles\n                  );\n\n                  value = stringifyStyleAttributes(filteredAST);\n\n                  if (value.length === 0) {\n                    delete frame.attribs[a];\n                    return;\n                  }"
+        }
+      ]
+    }
+  },
+  "hermes_package_bin_files": [
+    "hermesc"
+  ],
+  "hermes_help_exit": 0,
+  "hermes_execution_options": [
+    "    -exec                            - Execute the provided script (default)",
+    "  -b                                 - Treat the input as executable bytecode"
+  ],
+  "bundle_sha256": "c9cef72b73b925fa0e3adb0f998a9e7012f1016ad38846c03b0034252a2a1d07"
+}

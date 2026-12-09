@@ -1,0 +1,233 @@
+{
+  "schema": "sefaria.exact-metro-bundle-ecmascript-vm/1",
+  "at": "2026-12-09T17:31:08.224Z",
+  "status": "BENIGN_ECMASCRIPT_RUNTIME_PASS",
+  "runtime_engine": "Node v22.23.5 vm V8 12.4.254.21-node.57",
+  "bundle_sha256": "c9cef72b73b925fa0e3adb0f998a9e7012f1016ad38846c03b0034252a2a1d07",
+  "observer_sha256": "afd776d4bce9d8bb5cdb838e4ea7b75de787b75cf1c16d41d65d0705b8cbdd48",
+  "bundle_unchanged": true,
+  "globals_before": {
+    "require": "undefined",
+    "process": "undefined",
+    "Buffer": "undefined",
+    "Promise": "function",
+    "processKeys": [],
+    "processIsPlain": null,
+    "envKeys": [],
+    "envIsPlain": null,
+    "nodeEnv": null,
+    "nodeAPIs": []
+  },
+  "globals_after": {
+    "require": "undefined",
+    "process": "object",
+    "Buffer": "undefined",
+    "Promise": "function",
+    "processKeys": [
+      "env"
+    ],
+    "processIsPlain": true,
+    "envKeys": [
+      "NODE_ENV"
+    ],
+    "envIsPlain": true,
+    "nodeEnv": "production",
+    "nodeAPIs": [
+      [
+        "cwd",
+        "undefined"
+      ],
+      [
+        "binding",
+        "undefined"
+      ],
+      [
+        "versions",
+        "undefined"
+      ],
+      [
+        "release",
+        "undefined"
+      ],
+      [
+        "argv",
+        "undefined"
+      ],
+      [
+        "execPath",
+        "undefined"
+      ],
+      [
+        "exit",
+        "undefined"
+      ],
+      [
+        "nextTick",
+        "undefined"
+      ]
+    ]
+  },
+  "injected_host_values": [
+    "captured console",
+    "global alias to the existing globalThis"
+  ],
+  "no_node_host_require_process_buffer": true,
+  "bundle_owned_process_is_exact_original_metro_env_shim": true,
+  "total": 36,
+  "passed": 36,
+  "outcomes": [
+    {
+      "id": "sheet-empty",
+      "passed": true
+    },
+    {
+      "id": "sheet-null",
+      "passed": true
+    },
+    {
+      "id": "sheet-hebrew-cantillation",
+      "passed": true
+    },
+    {
+      "id": "sheet-spaces-newline",
+      "passed": true
+    },
+    {
+      "id": "sheet-emphasis",
+      "passed": true
+    },
+    {
+      "id": "sheet-approved-color-align",
+      "passed": true
+    },
+    {
+      "id": "sheet-approved-background",
+      "passed": true
+    },
+    {
+      "id": "sheet-white-background-policy",
+      "passed": true
+    },
+    {
+      "id": "sheet-unsupported-formatting",
+      "passed": true
+    },
+    {
+      "id": "sheet-list",
+      "passed": true
+    },
+    {
+      "id": "sheet-table-colspan",
+      "passed": true
+    },
+    {
+      "id": "sheet-ordinary-https-link",
+      "passed": true
+    },
+    {
+      "id": "sheet-source-sup-class",
+      "passed": true
+    },
+    {
+      "id": "sheet-literal-entities",
+      "passed": true
+    },
+    {
+      "id": "sheet-ordinary-heading-text",
+      "passed": true
+    },
+    {
+      "id": "sheet-editor-comment",
+      "passed": true
+    },
+    {
+      "id": "sheet-double-escaped-entity",
+      "passed": true
+    },
+    {
+      "id": "sheet-mixed-language",
+      "passed": true
+    },
+    {
+      "id": "text-empty",
+      "passed": true
+    },
+    {
+      "id": "text-null",
+      "passed": true
+    },
+    {
+      "id": "text-hebrew-cantillation",
+      "passed": true
+    },
+    {
+      "id": "text-block-separators",
+      "passed": true
+    },
+    {
+      "id": "text-three-br-forms",
+      "passed": true
+    },
+    {
+      "id": "text-table-separators",
+      "passed": true
+    },
+    {
+      "id": "text-entity-decoding",
+      "passed": true
+    },
+    {
+      "id": "text-single-decoding",
+      "passed": true
+    },
+    {
+      "id": "text-original-newline-policy",
+      "passed": true
+    },
+    {
+      "id": "text-original-list-policy",
+      "passed": true
+    },
+    {
+      "id": "text-ordinary-article",
+      "passed": true
+    },
+    {
+      "id": "text-mixed-language",
+      "passed": true
+    },
+    {
+      "id": "text-original-case-sensitive-separators",
+      "passed": true
+    },
+    {
+      "id": "text-collapse-blank-paragraph",
+      "passed": true
+    },
+    {
+      "id": "text-emphasis-and-punctuation",
+      "passed": true
+    },
+    {
+      "id": "text-literal-ampersand",
+      "passed": true
+    },
+    {
+      "id": "text-numeric-entity",
+      "passed": true
+    },
+    {
+      "id": "text-quoted-reference",
+      "passed": true
+    }
+  ],
+  "captured_logs": [
+    {
+      "method": "log",
+      "text": "{\"total\":36,\"passed\":36,\"outcomes\":[{\"id\":\"sheet-empty\",\"passed\":true},{\"id\":\"sheet-null\",\"passed\":true},{\"id\":\"sheet-hebrew-cantillation\",\"passed\":true},{\"id\":\"sheet-spaces-newline\",\"passed\":true},{\"id\":\"sheet-emphasis\",\"passed\":true},{\"id\":\"sheet-approved-color-align\",\"passed\":true},{\"id\":\"sheet-approved-background\",\"passed\":true},{\"id\":\"sheet-white-background-policy\",\"passed\":true},{\"id\":\"sheet-unsupported-formatting\",\"passed\":true},{\"id\":\"sheet-list\",\"passed\":true},{\"id\":\"sheet-table-colspan\",\"passed\":true},{\"id\":\"sheet-ordinary-https-link\",\"passed\":true},{\"id\":\"sheet-source-sup-class\",\"passed\":true},{\"id\":\"sheet-literal-entities\",\"passed\":true},{\"id\":\"sheet-ordinary-heading-text\",\"passed\":true},{\"id\":\"sheet-editor-comment\",\"passed\":true},{\"id\":\"sheet-double-escaped-entity\",\"passed\":true},{\"id\":\"sheet-mixed-language\",\"passed\":true},{\"id\":\"text-empty\",\"passed\":true},{\"id\":\"text-null\",\"passed\":true},{\"id\":\"text-hebrew-cantillation\",\"passed\":true},{\"id\":\"text-block-separators\",\"passed\":true},{\"id\":\"text-three-br-forms\",\"passed\":true},{\"id\":\"text-table-separators\",\"passed\":true},{\"id\":\"text-entity-decoding\",\"passed\":true},{\"id\":\"text-single-decoding\",\"passed\":true},{\"id\":\"text-original-newline-policy\",\"passed\":true},{\"id\":\"text-original-list-policy\",\"passed\":true},{\"id\":\"text-ordinary-article\",\"passed\":true},{\"id\":\"text-mixed-language\",\"passed\":true},{\"id\":\"text-original-case-sensitive-separators\",\"passed\":true},{\"id\":\"text-collapse-blank-paragraph\",\"passed\":true},{\"id\":\"text-emphasis-and-punctuation\",\"passed\":true},{\"id\":\"text-literal-ampersand\",\"passed\":true},{\"id\":\"text-numeric-entity\",\"passed\":true},{\"id\":\"text-quoted-reference\",\"passed\":true}]}"
+    }
+  ],
+  "error": null,
+  "hermes_runtime_claim": false,
+  "full_application_or_native_ui_claim": false
+}

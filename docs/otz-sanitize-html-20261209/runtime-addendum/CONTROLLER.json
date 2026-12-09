@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-09T17:31:08.224Z",
+  "node_exit": 0,
+  "status": "BENIGN_ECMASCRIPT_RUNTIME_PASS",
+  "total": 36,
+  "passed": 36,
+  "no_node_host_capabilities": true,
+  "exact_bundle_owned_metro_env_shim": true,
+  "result_sha256": "dd91dc83b630e0274974e36146f137ce662dd9297b8bc088a5dc07a0682dc532",
+  "observer_sha256": "afd776d4bce9d8bb5cdb838e4ea7b75de787b75cf1c16d41d65d0705b8cbdd48",
+  "prelude_sha256": "c118cbe823031197e989134a0354275067d0f5c0157dde853f46dac3b132adc9",
+  "error": null,
+  "stderr": "",
+  "hermes_runtime_claim": false
+}
